@@ -1,0 +1,9 @@
+los paquetes EB se identifican directamente en el panel principal de wireshark
+Son los que dicen Enhaced Beacon
+El frame type de estos paquetes es Beacon(0x0)
+El parametro join Metric se encuentra dentro de:
+IEEE 802.15.4
+	Payload
+		MLME IE
+			TSCH
+

@@ -1,0 +1,7 @@
+Minimal:
+	Utiliza un unico slotframe dedicado al trafico de control
+
+Orchestra:
+	Multiples slotframes simultaneamente
+
+En el timeline de cooja los patrones de transmision no son regulares

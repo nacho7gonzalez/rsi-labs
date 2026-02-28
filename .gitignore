@@ -1,0 +1,5 @@
+# Ignorar carpetas de compilacion
+**/build/
+
+# Ignoro los .zip
+*.zip
