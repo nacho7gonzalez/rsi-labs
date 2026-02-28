@@ -6,4 +6,4 @@ Laboratorios del 1 al 6 de la asignatura _Redes de sensores Inalambricos_ de la 
 
 - [Ignacio Gonzalez](https://linkedin.com/in/ignaciogonzalez-eng/)
 - Pablo Dominguez
-- Matias Khon
+- Matias Kohn
